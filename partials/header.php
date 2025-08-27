@@ -44,13 +44,13 @@ require 'config/database.php';
                 </li>
                 <li class="nav__profile">
                     <div class="avater">
-                        <img src="./images/IMG-20240617-WA0047.jpg" alt="cheeck path">
+                         <img src="./images/IMG-20240617-WA0047.jpg" alt="cheeck path">
                     </div>
                     <ul>
                         <li><a href="<?= ROOT_URL ?>admin/dashboard.php">Dashboard</a></li>
                         <li><a href="<?= ROOT_URL ?>logout.php">Logout</a></li>
                     </ul>
-                </li>
+                </li> 
 
             </ul>
             <button id="open__nav-btn">
